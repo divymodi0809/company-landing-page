@@ -199,3 +199,33 @@ nav a {
     }
 
 }
+/* Mobile Navigation Button */
+
+.menu-toggle {
+    display: none;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Mobile View */
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}

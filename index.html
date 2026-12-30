@@ -11,6 +11,9 @@
     <header>
         <nav>
             <h2>TechNova</h2>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    ☰
+</button>
 
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -85,7 +88,20 @@
     <a href="mailto:hello@technova.com" class="btn">
         Email Us
     </a>
+<form id="contactForm">
 
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter your email"
+        required
+    >
+
+    <button type="submit">Submit</button>
+
+    <p id="formMessage"></p>
+
+</form>
 </section>
 </main>
 <footer class="footer">
@@ -95,5 +111,6 @@
     <p>Designed with care by TechNova.</p>
 
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
